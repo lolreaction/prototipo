@@ -1,0 +1,19 @@
+[package]
+name = "pedidos"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.31"
+egui = "0.31"
+tokio = { version = "1", features = ["full"] }
+tokio-postgres = "0.7"
+chrono = { version = "0.4", features = ["serde"] }
+postgres-types = { version = "0.2", features = ["with-chrono-0_4"] }
+anyhow = "1.0"  # Para manejo de errores más simple
+
+[profile.dev]
+opt-level = 0
+
+[profile.release]
+opt-level = 3
